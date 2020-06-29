@@ -1,1 +1,2 @@
 # Declaración del problema
+### Actualmente hemos observado que en nuestra comunidad tiene muchos espacios y lugares que no son visitados por las personas que vienen de otros lugares, tenemos grandes recursos y grandes espacios pero todo esto se desaprovecha por tener poca información del corregimiento, nos vimos en la obligación de crear una aplicación mediante la cual el usuario tendrá el conocimiento de todos los lugares  que ofrece Santa Elena.
