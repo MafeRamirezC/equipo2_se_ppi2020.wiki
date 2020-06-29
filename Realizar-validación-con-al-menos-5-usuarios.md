@@ -1,3 +1,1 @@
-![](validacion_usuarios.png)
-![](validacion_usuarios)
-![](file:///C:/Users/Usuario/Pictures/validacion_usuarios.png)
+![](https://i.picasion.com/pic90/938b737ea3ddbf81418406ecaead43ab.gif)
