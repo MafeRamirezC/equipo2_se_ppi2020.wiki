@@ -1,2 +1,4 @@
 # Declaración del problema
-### Actualmente hemos observado que en nuestra comunidad tiene muchos espacios y lugares que no son visitados por las personas que vienen de otros lugares, tenemos grandes recursos y grandes espacios pero todo esto se desaprovecha por tener poca información del corregimiento, nos vimos en la obligación de crear una aplicación mediante la cual el usuario tendrá el conocimiento de todos los lugares  que ofrece Santa Elena.
+### En nuestra comunidad tenemos muchos espacios y recursos naturales que no son aprovechados en su totalidad por lo tanto queremos implementar una solución factible a los visitantes de Santa Elena, con Explore SE buscamos que los turistas tengan la posibilidad de ver todos los lugares y actividades que se proponen en el corregimiento y los comerciantes podrían acceder y registrar su negocio y así establecer una mejor información segura, rápida y accesible a través de nuestra aplicación. 
+
+ 
