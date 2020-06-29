@@ -1,1 +1,1 @@
-![](Validacion_usuarios)
+![](validacion_usuarios.png)
