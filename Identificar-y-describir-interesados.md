@@ -1,4 +1,4 @@
-## Identificación y descripción de interesados
-* Turistas: su función en nuestra aplicación seria consultar información de su interés, incluyendo espacios de recreación hasta restaurantes. 
-* Comerciantes:tendrán un rol importante ya que ellos ofrecerán su servicio en nuestra aplicación y así darán a conocer sus negocios o emprendimientos
-* Administradores:encargados de registrar a los comerciantes en la aplicación para así tener la información de cada servicio completa y garantizada. 
+![](https://i.picasion.com/pic90/960d2dd6ea171fa6e71f645aabd56e5a.gif)
+![](https://i.picasion.com/pic90/e9b35105a432e35ef5f71761163d5366.gif)
+![](https://i.picasion.com/pic90/6b73df54c205a3450ef88848bd29121a.gif)
+![](https://i.picasion.com/pic90/fa39e51ad1811880aab476a6430aa73f.gif)
