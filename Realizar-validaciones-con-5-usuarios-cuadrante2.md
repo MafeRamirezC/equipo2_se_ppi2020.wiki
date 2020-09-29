@@ -1,4 +1,4 @@
-![](https://i.picasion.com/pic90/f8085c5b3cb9d1148ecd2e0913d1b077.gif)
+
 ![](https://i.picasion.com/pic90/0d9e3be1c86605e0ca3da28ef643f7bc.gif)
 ![](https://i.picasion.com/pic90/343710d5ef64f731293ebca8aad3113e.gif)
 ![](https://i.picasion.com/pic90/4b6d76968fbc034f8642e612f56361bc.gif)
