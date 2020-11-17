@@ -1,4 +1,2 @@
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/2hQ2QPf/493a3c37-33c2-4255-9462-a150f2ad1cb2.jpg" alt="493a3c37-33c2-4255-9462-a150f2ad1cb2" border="0"></a>
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/NZy31dj/a33be872-ee68-4b08-a0f9-1c722a143888.jpg" alt="a33be872-ee68-4b08-a0f9-1c722a143888" border="0"></a>
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/59zvjCb/e7903d2f-25fe-4907-8f3d-6e4aa6666d4a.jpg" alt="e7903d2f-25fe-4907-8f3d-6e4aa6666d4a" border="0"></a>
-<a href="https://ibb.co/bJpLC72"><img src="https://i.ibb.co/rsnMzvc/ce32c0a0-6994-437f-bbc7-b7e3513c11e9.jpg" alt="ce32c0a0-6994-437f-bbc7-b7e3513c11e9" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/t3XMVbY/1.png" alt="1" border="0"></a>
+<a href="https://ibb.co/86Fs4yF"><img src="https://i.ibb.co/r4n0fBn/2.png" alt="2" border="0"></a>
