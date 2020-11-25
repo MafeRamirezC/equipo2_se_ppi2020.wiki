@@ -1,2 +1,2 @@
-https://ibb.co/542X5BR
-https://ibb.co/Hqhd0vs
+[modelologico1](https://ibb.co/542X5BR)
+[modelologico2](https://ibb.co/Hqhd0vs)
