@@ -1,2 +1,2 @@
 <a href="https://ibb.co/542X5BR"><img src="https://i.ibb.co/Rb7GCzD/modelologico1.png" alt="modelologico1" border="0"></a>
-(<a href="https://ibb.co/Hqhd0vs"><img src="https://i.ibb.co/qpJ5zGf/modelologico2.png" alt="modelologico2" border="0"></a>)
+<a href="https://ibb.co/Hqhd0vs"><img src="https://i.ibb.co/qpJ5zGf/modelologico2.png" alt="modelologico2" border="0"></a>
